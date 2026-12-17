@@ -30,6 +30,8 @@ All of them are written by hand. No `java.util` collections or library sorting a
 
 ## Compile and run
 
+Requires Java 17 or newer.
+
 ```bash
 javac *.java && java Main < in.txt
 ```
